@@ -4,6 +4,37 @@
       "rev": "422c0e8ef42e2315a5b58dc281fccc59b816c37a",
       "src": "https://github.com/dense-analysis/ale"
     },
+    "gitsigns.nvim": {
+      "rev": "68ba77c0a12f4b9527fa74fb6be9a34358a88bf3",
+      "src": "https://github.com/lewis6991/gitsigns.nvim"
+    },
+    "go.nvim": {
+      "rev": "7be72a67e3850d9dae7fd46681c7c8d521e1d98c",
+      "src": "https://github.com/ray-x/go.nvim"
+    },
+    "lualine.nvim": {
+      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
+      "src": "https://github.com/nvim-lualine/lualine.nvim"
+    },
+    "mini.animate": {
+      "rev": "1c243baec3a308ea3552fbbd2f5d24ed804bf17d",
+      "src": "https://github.com/nvim-mini/mini.animate",
+      "version": "'stable'"
+    },
+    "mini.cursorword": {
+      "rev": "331bc17172e41343d39d91a4ab571d510766812e",
+      "src": "https://github.com/nvim-mini/mini.cursorword",
+      "version": "'stable'"
+    },
+    "mini.pairs": {
+      "rev": "4a014143fcb4e9df26198ccb3ecff3b9e77a048c",
+      "src": "https://github.com/nvim-mini/mini.pairs",
+      "version": "'stable'"
+    },
+    "neoscroll.nvim": {
+      "rev": "c8d29979cb0cb3a2437a8e0ae683fd82f340d3b8",
+      "src": "https://github.com/karb94/neoscroll.nvim"
+    },
     "nvim-lspconfig": {
       "rev": "588dd9e8b239e67d5bbf91eaeb112d6d77c74ace",
       "src": "https://github.com/neovim/nvim-lspconfig"
@@ -23,6 +54,10 @@
     "plenary.nvim": {
       "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
       "src": "https://github.com/nvim-lua/plenary.nvim"
+    },
+    "smear-cursor.nvim": {
+      "rev": "f6cb57c342268177f719acc3968b9d8de3ecc969",
+      "src": "https://github.com/sphamba/smear-cursor.nvim"
     },
     "telescope.nvim": {
       "rev": "1e1bab730218eaf97fce743be3f56e51075928ac",
