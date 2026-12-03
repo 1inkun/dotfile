@@ -22,11 +22,12 @@ vim.api.nvim_create_autocmd("BufEnter", {
 
 vim.opt.complete:append('o')
 
-vim.opt.completeopt = { 'menuone', 'noselect' }
+vim.opt.completeopt = { 'fuzzy', 'menuone' }
 
 -- 外观
 vim.o.pumheight = 6 
-vim.o.pumblend = 10
-vim.o.pummaxwidth = 32
+vim.o.pumblend = 20
+vim.o.pummaxwidth = 64
 vim.o.pumborder = "double"
-
+vim.api.nvim_set_hl(0, "Pmenu", { bg = "NONE" })
+vim.api.nvim_set_hl(0, "PmenuSbar", { bg = "NONE" })

@@ -9,26 +9,47 @@ require('nvim-treesitter').setup {
 }
 require('nvim-treesitter').install { 'go', 'javascript', 'zig', 'typescript', 'html', 'css' }
 -- file
-require('telescope').setup({
-    pickers = {
-        find_files = {
-            theme = "cursor",
-        }
-    },
-})
+require('telescope').setup()
 require('oil').setup()
 -- appearance
-require('onedark').setup({
-	style = "warmer"
-}) 
-require('onedark').load()
-require('lualine').setup({
-    options = {
-        theme = 'onedark',
-    }
+require('ayu').setup({
+	mirage = true,
+    terminal = false,
+    overrides = {
+        Comment = { italic = false },
+        Normal = { bg = "None" },
+        NormalFloat = { bg = "none" },
+        Folded = { bg = "None" },
+        FoldColumn = { bg = "None" },
+        -- CursorLine = { bg = "None" },
+        -- CursorColumn = { bg = "None" },
+        VertSplit = { bg = "None" },
+    },
+})
+require('ayu').colorscheme()
+-- require('nordic').load()
+vim.api.nvim_set_hl(0, 'StatusLine', { bg = 'NONE', ctermbg = 'NONE' })
+vim.api.nvim_set_hl(0, 'StatusLineNC', { bg = 'NONE', ctermbg = 'NONE' })
+require("slimline").setup({
+    style = 'fg',
+    hl = {
+        primary = 'StatusLine',
+        secondary = 'StatusLineNC',
+        base = 'StatusLine',
+        base_inactive = 'StatusLineNC',
+    },
+    configs = {
+        progress = {
+            follow = false,
+        },
+    },
+    -- spaces = {
+    --     components = '',
+    --     left = '',
+    --     right = ''
+    -- },
 })
 require('mini.cursorword').setup()
-require('neoscroll').setup()
 require('smear_cursor').setup({
     stiffness = 0.8,                      -- 0.6      [0, 1]ini
     trailing_stiffness = 0.6,             -- 0.45     [0, 1]
@@ -46,5 +67,13 @@ require('config.options')
 -- lsp
 require('config.lsp')
 require('go').setup()
+local format_sync_grp = vim.api.nvim_create_augroup("GoFormat", {})
+vim.api.nvim_create_autocmd("BufWritePre", {
+  pattern = "*.go",
+  callback = function()
+   require('go.format').goimports()
+  end,
+  group = format_sync_grp,
+})
 -- utils
 require('mini.pairs').setup()

@@ -9,6 +9,10 @@ vim.o.tabstop = 4
 vim.o.softtabstop = 4
 vim.o.smartindent = true
 
+-- 换行
+vim.o.linebreak = true
+vim.o.breakindent = true
+
 -- 搜索
 -- vim.o.ignorecase = true
 -- vim.o.smartcase = true
